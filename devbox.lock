@@ -1,41 +1,41 @@
 {
   "lockfile_version": "1",
   "packages": {
-    "elan@4.3.0": {
-      "last_modified": "2026-11-28T20:25:06Z",
-      "resolved": "github:NixOS/nixpkgs/9de57ddbd4f8f6001f08020a2db0187e2e499888#elan",
+    "elan@4.5.0": {
+      "last_modified": "2026-12-26T05:38:13Z",
+      "resolved": "github:NixOS/nixpkgs/dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0#elan",
       "source": "devbox-search",
-      "version": "4.3.0",
+      "version": "4.5.0",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/gb27k5l9nx19vhalb1i5j8pwfbxvlb28-elan-4.3.0",
+              "path": "/nix/store/8lqgqsnvg92dxym2j7kz4cw8002kn7hh-elan-4.5.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/gb27k5l9nx19vhalb1i5j8pwfbxvlb28-elan-4.3.0"
+          "store_path": "/nix/store/8lqgqsnvg92dxym2j7kz4cw8002kn7hh-elan-4.5.0"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/gck0ij81knrinq05l3d9a0d11vdnl09c-elan-4.3.0",
+              "path": "/nix/store/vy9hd41bdhmjyc3n2afcs94mz2m7l12s-elan-4.5.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/gck0ij81knrinq05l3d9a0d11vdnl09c-elan-4.3.0"
+          "store_path": "/nix/store/vy9hd41bdhmjyc3n2afcs94mz2m7l12s-elan-4.5.0"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/bzldzm5lh6fmhhbal6ajq4b63fcib7j6-elan-4.3.0",
+              "path": "/nix/store/93f1iwv6nfy777li46i35kbc7wagjv83-elan-4.5.0",
               "default": true
             }
           ],
-          "store_path": "/nix/store/bzldzm5lh6fmhhbal6ajq4b63fcib7j6-elan-4.3.0"
+          "store_path": "/nix/store/93f1iwv6nfy777li46i35kbc7wagjv83-elan-4.5.0"
         }
       }
     },
